@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 75" shape-rendering="crispEdges">
+ <path fill="#111" d="M12 3h3V1h41v2h4v2h3v3h3v30h-3v4h-4v3h-4v2h8v2h3v3h3v10H57v2h-3v2h3v3h3v4H3v-5h2v-3h3v-3h2v-2H4V48h3v-2h5v-2h-2V5h2z"/>
+ <path fill="#8b8b81" d="M13 5h3V3h40v2h4v2h2v2h2v28h-3v4h-4v2h-5v4H14v-4h-2V6h1z"/>
+ <path fill="#c4c4b6" d="M13 5h42v37H13zM57 7h3v2h2v26h-2v3h-3z"/>
+ <path fill="#fafaf0" d="M12 5h2V3h40v2H14v36h-2zM15 42h38v1H15z"/>
+ <path fill="#61615d" d="M54 6h2v35h-2zM58 12h1v12h-1zM61 14h1v10h-1zM15 7h37v29H15z"/>
+ <path fill="#fafaf0" d="M16 35h35V9h2v28H16z"/>
+ <path fill="#141723" d="M17 8h33v2h1v23h-2v2H18v-2h-2V10h1z"/>
+ <path fill="#003556" d="M20 10h27v2h2v19h-2v2H20v-2h-2V12h2z"/>
+ <path fill="#00587c" d="M20 11h17v2h-4v2h-4v2h-4v2h-4v2h-2v-8h1z"/>
+ <path fill="#00ffff" d="M26 16h3v6h-3zM38 16h3v6h-3zM24 24h3v2h-3zM27 26h3v2h-3zM30 28h7v2h-7zM37 26h3v2h-3zM40 24h3v2h-3z"/>
+ <path fill="#fff" d="M21 13h3v1h-3zM44 38h6v3h-6z"/><path fill="#343632" d="M44 38h6v2h-6zM17 39h6v1h-6zM18 44h34v2H18z"/><path fill="#39ff28" d="M45 39h3v1h-3z"/>
+ <path fill="#818177" d="M8 48h54v2h3v2h2v8H56v2H11v-3H6V49h2z"/>
+ <path fill="#c4c4b6" d="M6 49h50v11H6zM58 49h3v2h2v2h-5zM9 47h6v2H9z"/>
+ <path fill="#fff" d="M6 49h49v2H8v8H6zM32 56h19v1H32z"/>
+ <path fill="#414141" d="M10 53h2v5h-2zM14 53h2v5h-2zM18 53h2v5h-2zM31 52h22v4H31zM60 55h1v4h-1zM63 55h1v4h-1z"/>
+ <path fill="#101010" d="M33 53h17v2H33zM45 57h5v2h-5z"/><path fill="#00f000" d="M24 54h3v2h-3z"/>
+ <path fill="#84847a" d="M11 62h41v2h2v3h2v2h2v2H5v-2h2v-3h2v-2h2z"/>
+ <path fill="#fff" d="M12 62h40v2h1v2h2v2h2v1H6v-1h2v-3h2v-2h2z"/>
+ <path stroke="#6c6c68" stroke-width="1.5" stroke-dasharray="3 1" d="M12 64h39M10 66h43M9 68h12m21 0h12"/><path fill="#666" d="M22 67h18v2H22z"/>
+ <path fill="none" stroke="#161616" stroke-width="2" d="M68 55h6v2h2v4h-2v2h-7v3"/>
+ <path fill="#111" d="M63 64h8v2h2v3h2v4h-1v1H63v-2h-2v-6h2z"/><path fill="#bebeb1" d="M64 66h6v2h2v2h1v2h-9v-2h-1v-3h1z"/><path fill="#fff" d="M64 66h2v2h-2zM68 66h2v2h-2z"/>
+</svg>
