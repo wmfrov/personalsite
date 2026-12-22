@@ -54,7 +54,7 @@
     },
     {
       "title": "personal website",
-      "blurb": "This website you're on right now! Features an LLM visualization, hosted on github pages and deployed automatically with github actions. Made on Replit",
+      "blurb": "This website you're on right now! Features a Windows 98-style desktop you can break and fix, with the original LLM visualization in Earlier Builds. Hosted on github pages and deployed automatically with github actions. Made on Replit",
       "tag": "vibecoded",
       "year": "2026",
       "repo": "https://github.com/wmfrov/personalsite",

@@ -1,8 +1,8 @@
 # personalsite
 
-The source for [willziegler.com](https://willziegler.com) — a personal site featuring a live, in-browser AI dashboard.
+The source for [willziegler.com](https://willziegler.com) — a personal site styled as a Windows 98 desktop, with the original AI dashboard in Earlier Builds.
 
-![AI Dashboard](artifacts/retro-ai/public/opengraph.jpg)
+![Will 98 desktop](artifacts/retro-ai/public/opengraph.jpg)
 
 ## What's inside
 
