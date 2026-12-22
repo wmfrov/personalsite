@@ -47,6 +47,8 @@ export function Footer({ seed, setSeed, seedData, palette, setPalette, aboutOpen
         </span>
       </div>
 
+      <a className="retro-button text-xs" href={import.meta.env.BASE_URL}>Will 98</a>
+
       <PalettePicker palette={palette} setPalette={setPalette} />
 
       <form
